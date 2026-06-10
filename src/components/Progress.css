@@ -1,0 +1,135 @@
+/* ===========================
+   PROGRESS
+   =========================== */
+
+.progress {
+  padding: 5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress__squiggle {
+  position: absolute;
+  top: 10%;
+  right: -40px;
+  width: 300px;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.progress__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* ---- Image ---- */
+.progress__image-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.progress__img-frame {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #ddd;
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.progress__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Coral triangles */
+.progress__tri {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.progress__tri--top {
+  border-left: 45px solid transparent;
+  border-right: 45px solid transparent;
+  border-bottom: 78px solid var(--color-red-accent);
+  top: -10px;
+  left: 10px;
+  opacity: 0.85;
+}
+
+.progress__tri--bottom {
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 52px solid var(--color-red-accent);
+  bottom: 15px;
+  left: 40px;
+  opacity: 0.7;
+}
+
+/* ---- Text ---- */
+.progress__heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.25rem;
+}
+
+.progress__body {
+  font-size: 0.9rem;
+  color: var(--color-gray-text);
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
+  max-width: 400px;
+}
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+
+@media (max-width: 1024px) {
+  .progress__inner {
+    gap: 2.5rem;
+  }
+
+  .progress__img-frame {
+    width: 270px;
+    height: 270px;
+  }
+}
+
+@media (max-width: 768px) {
+  .progress__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .progress__body {
+    max-width: 100%;
+  }
+
+  .progress__img-frame {
+    width: 250px;
+    height: 250px;
+  }
+
+  .progress__squiggle {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .progress__img-frame {
+    width: 210px;
+    height: 210px;
+  }
+}

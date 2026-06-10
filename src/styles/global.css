@@ -1,0 +1,283 @@
+@import url('https://fonts.cdnfonts.com/css/satoshi');
+@import url('https://fonts.googleapis.com/css2?family=Gabriela&display=swap');
+
+/* ===========================
+   GLOBAL STYLES
+   =========================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-black: #111111;
+  --color-white: #ffffff;
+  --color-bg: #f7f7f5;
+
+  --color-gray-light: #f1f1f1;
+  --color-gray-mid: #888888;
+  --color-gray-text: #555555;
+
+  --color-green-highlight: #dce8d8;
+  --color-pink-highlight: #f2b8dc;
+  --color-yellow-highlight: #f3c64e;
+
+  --color-mint-bg: #dce8d8;
+
+  --color-red-accent: #ff6b6b;
+  --color-purple-accent: #8b5cf6;
+
+  /* Typography */
+  --font-display: 'Gabriela', serif; /* Replace with Gerbil font if available */
+  --font-body: 'Satoshi', sans-serif;
+
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+
+  --max-width: 1400px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-black);
+  background: var(--color-bg);
+  line-height: 1.5;
+  overflow-x: hidden;
+  font-weight: 400;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+
+/* ===========================
+   TYPOGRAPHY
+   =========================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1;
+}
+
+h1 {
+  font-size: 100px;
+  line-height: 116px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 72px;
+  line-height: 84px;
+}
+
+h3 {
+  font-size: 48px;
+  line-height: 58px;
+}
+
+p {
+  font-family: var(--font-body);
+  font-size: 24px;
+  line-height: 36px;
+  font-weight: 400;
+  color: var(--color-gray-text);
+}
+
+/* ===========================
+   BUTTONS
+   =========================== */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--color-black);
+  color: var(--color-white);
+
+  border: none;
+  border-radius: 999px;
+
+  padding: 0.9rem 2rem;
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background: #222;
+}
+
+/* ===========================
+   LINKS
+   =========================== */
+
+.read-more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+
+  color: var(--color-black);
+
+  transition: all 0.3s ease;
+}
+
+.read-more-link::after {
+  content: "—";
+}
+
+.read-more-link:hover {
+  gap: 0.8rem;
+}
+
+/* ===========================
+   HIGHLIGHTS
+   =========================== */
+
+.highlight-green,
+.highlight-pink,
+.highlight-yellow {
+  display: inline-block;
+  padding: 0 14px;
+  border-radius: 999px;
+}
+
+.highlight-green {
+  background: var(--color-green-highlight);
+}
+
+.highlight-pink {
+  background: var(--color-pink-highlight);
+}
+
+.highlight-yellow {
+  background: var(--color-yellow-highlight);
+}
+
+/* ===========================
+   UNDERLINE DECORATION
+   =========================== */
+
+.underline-deco {
+  position: relative;
+}
+
+.underline-deco::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+
+  width: 100%;
+  height: 4px;
+
+  background: var(--color-yellow-highlight);
+  border-radius: 999px;
+}
+
+/* ===========================
+   SECTIONS
+   =========================== */
+
+section {
+  padding: 6rem 0;
+}
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 2rem;
+  }
+
+  h1 {
+    font-size: 72px;
+    line-height: 84px;
+  }
+
+  h2 {
+    font-size: 56px;
+    line-height: 66px;
+  }
+
+  p {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1.25rem;
+  }
+
+  section {
+    padding: 4rem 0;
+  }
+
+  h1 {
+    font-size: 48px;
+    line-height: 58px;
+  }
+
+  h2 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  h3 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  p {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}

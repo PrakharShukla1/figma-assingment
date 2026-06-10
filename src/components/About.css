@@ -1,0 +1,138 @@
+/* ===========================
+   ABOUT
+   =========================== */
+
+.about {
+  padding: 5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.about__blob {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  background: radial-gradient(circle, rgba(255, 180, 190, 0.35) 0%, transparent 70%);
+  top: 10%;
+  left: 30%;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.about__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* ---- Text ---- */
+.about__heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.25rem;
+}
+
+.about__body {
+  font-size: 0.9rem;
+  color: var(--color-gray-text);
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
+  max-width: 380px;
+}
+
+/* ---- Image frame ---- */
+.about__image-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about__img-frame {
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #ddd;
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.about__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Coral triangles */
+.about__tri {
+  position: absolute;
+  width: 0;
+  height: 0;
+  z-index: 0;
+}
+
+.about__tri--lg {
+  border-left: 55px solid transparent;
+  border-right: 55px solid transparent;
+  border-bottom: 95px solid var(--color-red-accent);
+  top: -20px;
+  right: 20px;
+  opacity: 0.85;
+}
+
+.about__tri--sm {
+  border-left: 35px solid transparent;
+  border-right: 35px solid transparent;
+  border-bottom: 60px solid var(--color-red-accent);
+  bottom: 10px;
+  right: 60px;
+  opacity: 0.7;
+}
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+
+@media (max-width: 1024px) {
+  .about__inner {
+    gap: 2.5rem;
+  }
+
+  .about__img-frame {
+    width: 280px;
+    height: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .about__body {
+    max-width: 100%;
+  }
+
+  .about__image-wrap {
+    order: -1;
+  }
+
+  .about__img-frame {
+    width: 260px;
+    height: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about__img-frame {
+    width: 220px;
+    height: 220px;
+  }
+}

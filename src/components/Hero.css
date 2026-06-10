@@ -1,0 +1,161 @@
+/* ===========================
+   HERO
+   =========================== */
+
+.hero {
+  position: relative;
+  padding: 5rem 0 4rem;
+  overflow: hidden;
+}
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 3rem;
+}
+
+/* ---- Heading ---- */
+.hero__heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--color-black);
+  margin-bottom: 1.25rem;
+}
+
+.hero__sub {
+  font-size: 0.95rem;
+  color: var(--color-gray-text);
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ---- Avatar cluster ---- */
+.hero__avatars {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  height: 220px;
+  margin: 0 auto;
+}
+
+.hero__avatar {
+  position: absolute;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid var(--color-white);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  background-color: #e0e0e0;
+}
+
+.hero__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Individual avatar sizes and positions */
+.avatar--pos1 { width: 90px; height: 90px; bottom: 20px; left: 0; }
+.avatar--pos2 { width: 80px; height: 80px; top: 10px; left: 13%; }
+.avatar--pos3 { width: 100px; height: 100px; top: 0; left: 32%; }
+.avatar--pos4 { width: 85px; height: 85px; top: 15px; left: 52%; }
+.avatar--pos5 { width: 110px; height: 110px; top: 5px; right: 15%; }
+.avatar--pos6 { width: 80px; height: 80px; bottom: 10px; right: 0; }
+
+/* ---- Decorative shapes ---- */
+.hero__shape {
+  position: absolute;
+  pointer-events: none;
+}
+
+.hero__shape--purple{
+  position: absolute;
+  width: 244px;
+  height: 244px;
+  right: 0;
+  top: 40px;
+  transform: rotate(-180deg);
+}
+
+.hero__shape--squiggle {
+  width: 50px;
+  height: 120px;
+  border: 3px solid var(--color-red-accent);
+  border-radius: 50%;
+  left: 40px;
+  top: 80px;
+  opacity: 0.6;
+  transform: rotate(-15deg) scaleX(0.4);
+}
+.hero__line {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero__line--left {
+  position: absolute;
+
+  left: 0;
+  top: 220px;
+
+  width: 70px;
+  height: auto;
+
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero__line--top {
+  display: none !important;
+}
+
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+
+@media (max-width: 1024px) {
+  .hero {
+    padding: 4rem 0 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero__heading {
+    font-size: clamp(1.9rem, 6vw, 2.8rem);
+  }
+
+  .hero__avatars {
+    height: 180px;
+  }
+
+  .avatar--pos1 { width: 70px; height: 70px; }
+  .avatar--pos2 { width: 65px; height: 65px; }
+  .avatar--pos3 { width: 80px; height: 80px; }
+  .avatar--pos4 { width: 70px; height: 70px; }
+  .avatar--pos5 { width: 85px; height: 85px; }
+  .avatar--pos6 { width: 65px; height: 65px; }
+
+  .hero__shape--purple { right: 20px; top: 30px; width: 44px; height: 58px; }
+  .hero__shape--squiggle { display: none; }
+}
+
+@media (max-width: 480px) {
+  .hero__avatars {
+    height: 160px;
+  }
+
+  .avatar--pos1 { width: 58px; height: 58px; }
+  .avatar--pos2 { width: 54px; height: 54px; }
+  .avatar--pos3 { width: 64px; height: 64px; }
+  .avatar--pos4 { width: 58px; height: 58px; }
+  .avatar--pos5 { width: 68px; height: 68px; }
+  .avatar--pos6 { width: 54px; height: 54px; }
+}
