@@ -1,16 +1,100 @@
-# React + Vite
+# Elementum Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React-based landing page developed from a Figma design as part of a frontend internship assignment.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://figma-assingment.vercel.app
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Responsive design for desktop, tablet, and mobile devices
+* Component-based React architecture
+* Modern UI implementation based on Figma
+* Reusable components
+* Optimized image handling
+* Clean and maintainable code structure
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* Vite
+* CSS3
+* JavaScript (ES6+)
+
+## Project Structure
+
+```text
+src/
+├── assets/
+│   └── images/
+├── components/
+│   ├── Navbar.jsx
+│   ├── Hero.jsx
+│   ├── About.jsx
+│   ├── Progress.jsx
+│   ├── Services.jsx
+│   ├── Testimonials.jsx
+│   ├── Newsletter.jsx
+│   └── Footer.jsx
+├── styles/
+└── App.jsx
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
+```
+
+Navigate to the project directory:
+
+```bash
+cd elementum
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+Preview production build:
+
+```bash
+npm run preview
+```
+
+## Assignment Objective
+
+The goal of this project was to convert a provided Figma design into a functional React application while maintaining:
+
+* Design accuracy
+* Responsive layout
+* Component reusability
+* Clean code practices
+* Cross-device compatibility
+
+## Deployment
+
+The project is deployed on Vercel.
+
+Live URL:
+https://figma-assingment.vercel.app
+
+## Author
+prakhar shukla
