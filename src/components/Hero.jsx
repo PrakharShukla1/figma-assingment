@@ -4,15 +4,21 @@ import purpleShape from '../assets/images/purple-shape.svg'
 import heroLine1 from '../assets/images/hero-line-1.svg'
 import heroLine2 from '../assets/images/hero-line-2.svg'
 
-const avatars = [
-  { src: '/src/assets/images/hero1.png', alt: 'Team member 1', cls: 'avatar--pos1' },
-  { src: '/src/assets/images/hero2.png', alt: 'Team member 2', cls: 'avatar--pos2' },
-  { src: '/src/assets/images/hero3.png', alt: 'Team member 3', cls: 'avatar--pos3' },
-  { src: '/src/assets/images/hero4.png', alt: 'Team member 4', cls: 'avatar--pos4' },
-  { src: '/src/assets/images/hero5.png', alt: 'Team member 5', cls: 'avatar--pos5' },
-  { src: '/src/assets/images/hero6.png', alt: 'Team member 6', cls: 'avatar--pos6' },
-]
+import hero1 from '../assets/images/hero1.png'
+import hero2 from '../assets/images/hero2.png'
+import hero3 from '../assets/images/hero3.png'
+import hero4 from '../assets/images/hero4.png'
+import hero5 from '../assets/images/hero5.png'
+import hero6 from '../assets/images/hero6.png'
 
+const avatars = [
+  { src: hero1, alt: 'Team member 1', cls: 'avatar--pos1' },
+  { src: hero2, alt: 'Team member 2', cls: 'avatar--pos2' },
+  { src: hero3, alt: 'Team member 3', cls: 'avatar--pos3' },
+  { src: hero4, alt: 'Team member 4', cls: 'avatar--pos4' },
+  { src: hero5, alt: 'Team member 5', cls: 'avatar--pos5' },
+  { src: hero6, alt: 'Team member 6', cls: 'avatar--pos6' },
+]
 export default function Hero() {
   return (
     <section className="hero" id="home">

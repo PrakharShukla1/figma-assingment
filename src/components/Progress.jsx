@@ -1,4 +1,5 @@
 import './Progress.css'
+import team from '../assets/images/team.png'
 
 export default function Progress() {
   return (
@@ -19,12 +20,12 @@ export default function Progress() {
         {/* Left image with triangles */}
         <div className="progress__image-wrap">
           <div className="progress__img-frame">
-            <img
-              src="/src/assets/images/team.png"
-              alt="Team working together at laptops"
-              className="progress__img"
-              loading="lazy"
-            />
+           <img
+  src={team}
+  alt="Team working together at laptops"
+  className="progress__img"
+  loading="lazy"
+/>
           </div>
           <div className="progress__tri progress__tri--top" aria-hidden="true"></div>
           <div className="progress__tri progress__tri--bottom" aria-hidden="true"></div>

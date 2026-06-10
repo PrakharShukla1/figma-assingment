@@ -1,17 +1,23 @@
 import './Testimonials.css'
 
+import customer2 from '../assets/images/customer2.png'
+import customer3 from '../assets/images/customer3.png'
+import customer4 from '../assets/images/customer4.png'
+import customer5 from '../assets/images/customer5.png'
+import customer6 from '../assets/images/customer6.png'
+import customer7 from '../assets/images/customer7.png'
+
 const sideAvatars = [
-  { src: '/src/assets/images/customer2.png', alt: 'Customer 2', cls: 'testimonials__side-avatar--1' },
-  { src: '/src/assets/images/customer3.png', alt: 'Customer 3', cls: 'testimonials__side-avatar--2' },
-  { src: '/src/assets/images/customer4.png', alt: 'Customer 4', cls: 'testimonials__side-avatar--3' },
+  { src: customer2, alt: 'Customer 2', cls: 'testimonials__side-avatar--1' },
+  { src: customer3, alt: 'Customer 3', cls: 'testimonials__side-avatar--2' },
+  { src: customer4, alt: 'Customer 4', cls: 'testimonials__side-avatar--3' },
 ]
 
 const rightAvatars = [
-  { src: '/src/assets/images/customer5.png', alt: 'Customer 5', cls: 'testimonials__right-avatar--1' },
-  { src: '/src/assets/images/customer6.png', alt: 'Customer 6', cls: 'testimonials__right-avatar--2' },
-  { src: '/src/assets/images/customer7.png', alt: 'Customer 7', cls: 'testimonials__right-avatar--3' },
+  { src: customer5, alt: 'Customer 5', cls: 'testimonials__right-avatar--1' },
+  { src: customer6, alt: 'Customer 6', cls: 'testimonials__right-avatar--2' },
+  { src: customer7, alt: 'Customer 7', cls: 'testimonials__right-avatar--3' },
 ]
-
 export default function Testimonials() {
   return (
     <section className="testimonials" id="testimonials">

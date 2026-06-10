@@ -1,4 +1,5 @@
 import './About.css'
+import meeting from '../assets/images/meeting.png'
 
 export default function About() {
   return (
@@ -27,11 +28,11 @@ export default function About() {
         <div className="about__image-wrap">
           <div className="about__img-frame">
             <img
-              src="/src/assets/images/meeting.png"
-              alt="Team meeting and collaboration"
-              className="about__img"
-              loading="lazy"
-            />
+  src={meeting}
+  alt="Team meeting and collaboration"
+  className="about__img"
+  loading="lazy"
+/>
           </div>
           {/* Coral triangle decorations */}
           <div className="about__tri about__tri--lg" aria-hidden="true"></div>
